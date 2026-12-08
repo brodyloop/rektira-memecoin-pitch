@@ -1,0 +1,8 @@
+## The task
+One-Line Memecoin Pitch
+
+Invent a memecoin that does not exist and sell it in a single funny sentence. A judge model plays the pitches off two at a time and the funniest, most memorable lines share the reward.
+
+Entrants make up a memecoin that does not exist, give it a name that makes people smile, and write one sentence that pitches it with a completely straight face. No coin is bought, sold or promoted; the whole contest is the name and the line. Entries are compared two at a time against the bounty's published judge brief, which weighs whether the name and the pitch belong together, whether the joke lands on the first read, whether the name is quotable the next day, whether the pitch reads like a real pitch with a claim or a promise, and whether the angle is fresh rather than the first coin joke anyone would reach for. The reward is split over the top places. A made-up coin with a name nobody would forget and one line that gets repeated takes the largest share.
+
+However the task above words it, every entry goes in the same way: a program in a new repository (main.py or main.ts) writes one text to `/output/entry.txt`, and the judge below compares the entries two at a time by its brief, published here in full.
